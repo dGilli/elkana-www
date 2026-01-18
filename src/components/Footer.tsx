@@ -7,11 +7,11 @@ import { socialMediaProfiles } from '@/components/SocialMedia'
 
 const navigation = [
     {
-        title: 'Work',
+        title: 'Explore',
         links: [
-            { title: 'FamilyFund', href: '/work/family-fund' },
-            { title: 'Unseal', href: '/work/unseal' },
-            { title: 'Phobia', href: '/work/phobia' },
+            { title: 'Rooms', href: '/work/family-fund' },
+            { title: 'Offers & Amenities', href: '/work/unseal' },
+            { title: 'Activities', href: '/work/phobia' },
             {
                 title: (
                     <>
@@ -23,11 +23,11 @@ const navigation = [
         ],
     },
     {
-        title: 'Company',
+        title: 'About',
         links: [
-            { title: 'About', href: '/about' },
-            { title: 'Process', href: '/process' },
-            { title: 'Blog', href: '/blog' },
+            { title: 'Sustainability', href: '/about' },
+            { title: 'FAQs', href: '/process' },
+            { title: 'Legal & Privacy Policy', href: '/blog' },
             { title: 'Contact us', href: '/contact' },
         ],
     },
@@ -88,8 +88,8 @@ function NewsletterForm() {
                 Sign up for our newsletter
             </h2>
             <p className="mt-4 text-sm text-neutral-700">
-                Subscribe to get the latest design news, articles, resources and
-                inspiration.
+                Subscribe to receive exclusive updates, travel tips, special
+                offers, and inspiration.
             </p>
             <div className="relative mt-6">
                 <input

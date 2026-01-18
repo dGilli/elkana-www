@@ -7,22 +7,24 @@ import { GridPattern } from '@/components/GridPattern'
 
 export function Testimonial({
     children,
+    name,
     client,
     className,
 }: {
     children: React.ReactNode
+    name: string
     client: { logo: ImageProps['src']; name: string }
     className?: string
 }) {
     return (
         <div
             className={clsx(
-                'relative isolate bg-neutral-50 py-16 sm:py-28 md:py-32',
+                'relative isolate bg-amber-100/50 py-16 sm:py-28 md:py-32',
                 className,
             )}
         >
             <GridPattern
-                className="absolute inset-0 -z-10 h-full w-full mask-[linear-gradient(to_bottom_left,white_50%,transparent_60%)] fill-neutral-100 stroke-neutral-950/5"
+                className="absolute inset-0 -z-10 h-full w-full mask-[linear-gradient(to_bottom_left,white_50%,transparent_60%)] fill-neutral-950/5 stroke-neutral-950/5"
                 yOffset={-256}
             />
             <Container>
@@ -34,11 +36,18 @@ export function Testimonial({
                             </p>
                         </blockquote>
                         <figcaption className="mt-10">
-                            <Image
-                                src={client.logo}
-                                alt={client.name}
-                                unoptimized
-                            />
+                            {name &&
+                                <span className="font-semibold text-neutral-950">
+                                    {name}
+                                </span>
+                            }
+                            {client &&
+                                <Image
+                                    src={client.logo}
+                                    alt={client.name}
+                                    unoptimized
+                                />
+                            }
                         </figcaption>
                     </figure>
                 </FadeIn>

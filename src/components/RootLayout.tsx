@@ -82,7 +82,7 @@ function Header({
                 </Link>
                 <div className="flex items-center gap-x-8">
                     <Button href="/contact" invert={invert}>
-                        Contact us
+                        Book now
                     </Button>
                     <button
                         ref={toggleRef}
@@ -147,12 +147,12 @@ function Navigation() {
     return (
         <nav className="mt-px font-display text-5xl font-medium tracking-tight text-white">
             <NavigationRow>
-                <NavigationItem href="/work">Our Work</NavigationItem>
-                <NavigationItem href="/about">About Us</NavigationItem>
+                <NavigationItem href="/work">Rooms</NavigationItem>
+                <NavigationItem href="/about">Offers</NavigationItem>
             </NavigationRow>
             <NavigationRow>
-                <NavigationItem href="/process">Our Process</NavigationItem>
-                <NavigationItem href="/blog">Blog</NavigationItem>
+                <NavigationItem href="/process">Sustainability</NavigationItem>
+                <NavigationItem href="/blog">Reservations</NavigationItem>
             </NavigationRow>
         </nav>
     )
@@ -252,12 +252,21 @@ function RootLayoutInner({ children }: { children: React.ReactNode }) {
                                 <div className="grid grid-cols-1 gap-y-10 pt-10 pb-16 sm:grid-cols-2 sm:pt-16">
                                     <div>
                                         <h2 className="font-display text-base font-semibold text-white">
-                                            Our offices
+                                            Location & Directions
                                         </h2>
-                                        <Offices
-                                            invert
-                                            className="mt-6 grid grid-cols-1 gap-8 sm:grid-cols-2"
-                                        />
+                                        <div
+                                            className="mt-6 grid grid-cols-1 gap-8 text-white sm:grid-cols-2"
+                                        >
+                                            <div
+                                                className="text-sm not-italic text-neutranl-300"
+                                            >
+                                                <strong className="text-white">
+                                                    2 Hours north of Windhoek near Hochfeld
+                                                </strong>
+                                                <br />
+                                                We place great importance on privacy, exact location details upon booking.
+                                            </div>
+                                        </div>
                                     </div>
                                     <div className="sm:border-l sm:border-transparent sm:pl-16">
                                         <h2 className="font-display text-base font-semibold text-white">
@@ -275,14 +284,14 @@ function RootLayoutInner({ children }: { children: React.ReactNode }) {
             <motion.div
                 layout
                 style={{ borderTopLeftRadius: 40, borderTopRightRadius: 40 }}
-                className="relative flex flex-auto overflow-hidden bg-white pt-14"
+                className="relative flex flex-auto overflow-hidden bg-amber-50 pt-14"
             >
                 <motion.div
                     layout
                     className="relative isolate flex w-full flex-col pt-9"
                 >
                     <GridPattern
-                        className="absolute inset-x-0 -top-14 -z-10 h-[1000px] w-full mask-[linear-gradient(to_bottom_left,white_40%,transparent_50%)] fill-neutral-50 stroke-neutral-950/5"
+                        className="absolute inset-x-0 -top-14 -z-10 h-[1000px] w-full mask-[linear-gradient(to_bottom_left,white_40%,transparent_50%)] fill-black/15 stroke-neutral-950/5"
                         yOffset={-96}
                         interactive
                     />
